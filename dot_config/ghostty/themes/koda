@@ -13,6 +13,8 @@ cursor-text = #101010
 selection-background = #272727
 selection-foreground = #b0b0b0
 
+split-divider-color = #272727
+
 # ANSI color palette (0-15)
 palette = 0=#101010
 palette = 1=#ff7676
