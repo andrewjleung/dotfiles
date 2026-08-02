@@ -1,0 +1,5 @@
+{
+  "packages": [
+    "../dot_pi/agent/extensions/neovim-embedded-pi-prototype"
+  ]
+}
