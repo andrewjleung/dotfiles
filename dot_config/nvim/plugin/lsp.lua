@@ -11,6 +11,7 @@ local servers = {
     gopls = {},
     rust_analyzer = {},
     stylua = {},
+    tailwindcss = {},
     tsgo = {},
     lua_ls = {
         on_init = function(client)
@@ -36,7 +37,11 @@ local servers = {
             })
         end,
         settings = {
-            Lua = {},
+            Lua = {
+                diagnostics = {
+                    globals = { 'rex' },
+                },
+            },
         },
     },
     astro = {},
